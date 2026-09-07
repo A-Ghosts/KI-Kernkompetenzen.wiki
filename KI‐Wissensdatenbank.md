@@ -1,4 +1,4 @@
-# Wissensdatenbank KI – aktueller Stand
+#aktueller Stand
 
 ## Darum geht es in diesem Dokument:
 
